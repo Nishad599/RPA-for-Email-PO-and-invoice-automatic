@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Databases & Logs
+*.db
+*.log
+data/invoices/
+data/pos/
+logs/
+
+# Extension
+chrome_extension/.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db

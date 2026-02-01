@@ -1,0 +1,275 @@
+[
+  {
+    "email_id": "40872",
+    "message_id": "<CAGMyarm8K20XrEA-Atf_miVVjyzsnxKATxibFPmi1Tb1vwj-Jg@mail.gmail.com>",
+    "subject": "Fwd: Request for PO",
+    "sender": "rahul kharote <rahulkharote69@gmail.com>",
+    "date": "Thu, 29 Jan 2026 14:02:21 +0530",
+    "attachments_processed": 0,
+    "po_data": {
+      "customer_name": "",
+      "customer_gstin": "",
+      "customer_pan": "",
+      "contact_person": "",
+      "customer_email": "rahulkharote69@gmail.com",
+      "customer_phone": "",
+      "billing_address": "",
+      "shipping_address": "",
+      "po_number": "3 from beaut 3601",
+      "po_date": "2026-01-29",
+      "delivery_date": "",
+      "items": [
+        {
+          "name": "from beaut",
+          "quantity": 3,
+          "unit": "pcs",
+          "unit_price": 0.0,
+          "sku": "",
+          "hsn_code": "",
+          "description": ""
+        }
+      ],
+      "subtotal": 0.0,
+      "tax_amount": 0.0,
+      "grand_total": 0.0,
+      "payment_terms": "",
+      "notes": ""
+    },
+    "extraction_confidence": 0.7,
+    "extraction_model": "llama3.2",
+    "inventory_check": {
+      "available_items": [
+        {
+          "name": "From Beaut 8683",
+          "quantity": 3.0,
+          "unit": "pcs",
+          "unit_price": 0.0,
+          "sku": "SKU02592",
+          "original_request": "from beaut"
+        }
+      ],
+      "unavailable_items": []
+    },
+    "invoice_path": "D:\\projects\\email_bot\\data\\invoices\\INV-20260129173325.pdf",
+    "email_sent": true
+  },
+  {
+    "email_id": "40873",
+    "message_id": "<CAGMyar=TGyvii6YXtRS_f2Oowsb0z6myAfsTuh1tDfmPq726eg@mail.gmail.com>",
+    "subject": "PO order for requirements",
+    "sender": "rahul kharote <rahulkharote69@gmail.com>",
+    "date": "Thu, 29 Jan 2026 14:34:36 +0530",
+    "attachments_processed": 1,
+    "po_data": {
+      "customer_name": "Atishri Plastics Pvt Limited",
+      "customer_gstin": "27AHEPK6442M1Z0",
+      "customer_pan": "",
+      "contact_person": "For Phoenix Enterprises",
+      "customer_email": "Pradeepkharote@gmail.com",
+      "customer_phone": "91-9137633097",
+      "billing_address": "Plot#D-79,TTC MIDC Turbhe Navi Mumbai, Maharashtra 400703",
+      "shipping_address": "",
+      "po_number": "WA0014",
+      "po_date": "2026-01-29",
+      "delivery_date": "",
+      "items": [
+        {
+          "name": "TLH225 L pot",
+          "quantity": 1,
+          "unit": "nos",
+          "unit_price": 1500.0,
+          "sku": "",
+          "hsn_code": "998559",
+          "description": ""
+        },
+        {
+          "name": "Filter ser 3",
+          "quantity": 2,
+          "unit": "nos",
+          "unit_price": 7670.0,
+          "sku": "",
+          "hsn_code": "998719",
+          "description": ""
+        },
+        {
+          "name": "o/p card 2 nos",
+          "quantity": 2,
+          "unit": "nos",
+          "unit_price": 5000.0,
+          "sku": "",
+          "hsn_code": "",
+          "description": ""
+        },
+        {
+          "name": "I/P card 2nos",
+          "quantity": 2,
+          "unit": "nos",
+          "unit_price": 5000.0,
+          "sku": "",
+          "hsn_code": "",
+          "description": ""
+        },
+        {
+          "name": "6A1 card 1 nos",
+          "quantity": 1,
+          "unit": "nos",
+          "unit_price": 1500.0,
+          "sku": "",
+          "hsn_code": "",
+          "description": ""
+        }
+      ],
+      "subtotal": 0.0,
+      "tax_amount": 0.0,
+      "grand_total": 0.0,
+      "payment_terms": "NET INR",
+      "notes": "Machine puts up in Production ,Observed satisfactory Running Material Required: TLH225 L pot,Filter ser 3 ,o/p card 2 nos, I/P card 2nos, 6A1 card 1 nos"
+    },
+    "extraction_confidence": 0.85,
+    "extraction_model": "llama3.2",
+    "inventory_check": {
+      "available_items": [
+        {
+          "name": "Tell Sport 9880",
+          "quantity": 1.0,
+          "unit": "pcs",
+          "unit_price": 1500.0,
+          "sku": "SKU05259",
+          "original_request": "TLH225 L pot"
+        },
+        {
+          "name": "After Grocer 8023",
+          "quantity": 2.0,
+          "unit": "pcs",
+          "unit_price": 7670.0,
+          "sku": "SKU02965",
+          "original_request": "Filter ser 3"
+        }
+      ],
+      "unavailable_items": [
+        {
+          "name": "o/p card 2 nos",
+          "quantity": 2.0,
+          "reason": "not_found"
+        },
+        {
+          "name": "I/P card 2nos",
+          "quantity": 2.0,
+          "reason": "not_found"
+        },
+        {
+          "name": "6A1 card 1 nos",
+          "quantity": 1.0,
+          "reason": "not_found"
+        }
+      ]
+    },
+    "invoice_path": "D:\\projects\\email_bot\\data\\invoices\\INV-20260129173357.pdf",
+    "email_sent": true
+  },
+  {
+    "email_id": "40876",
+    "message_id": "<CAGMyarmMhL78wHGVvkW8PNEnXjMTHJjW2zYrGBPeZKWfamQXrQ@mail.gmail.com>",
+    "subject": "invoice_INV-2025-0129.html.pdf po",
+    "sender": "rahul kharote <rahulkharote69@gmail.com>",
+    "date": "Thu, 29 Jan 2026 17:04:05 +0530",
+    "attachments_processed": 1,
+    "po_data": {
+      "customer_name": "ABC Company Pvt Ltd",
+      "customer_gstin": "27AABCU9603R1ZM",
+      "customer_pan": "",
+      "contact_person": "Rahul Kharote",
+      "customer_email": "rahul@abccompany.com",
+      "customer_phone": "+91 98765 43210",
+      "billing_address": "456 Industrial Area, Pune, Maharashtra 411001",
+      "shipping_address": "",
+      "po_number": "PO-2025-001234",
+      "po_date": "2025-01-29",
+      "delivery_date": "2025-02-28",
+      "items": [
+        {
+          "name": "Focus Healt",
+          "quantity": 13,
+          "unit": "",
+          "unit_price": 84.92,
+          "sku": "SKU00001",
+          "hsn_code": "",
+          "description": ""
+        },
+        {
+          "name": "Often Clothin",
+          "quantity": 59,
+          "unit": "",
+          "unit_price": 265.85,
+          "sku": "SKU00002",
+          "hsn_code": "",
+          "description": ""
+        },
+        {
+          "name": "Month Automotiv",
+          "quantity": 30,
+          "unit": "",
+          "unit_price": 90.9,
+          "sku": "SKU00003",
+          "hsn_code": "",
+          "description": ""
+        },
+        {
+          "name": "Collection Electronic",
+          "quantity": 13,
+          "unit": "",
+          "unit_price": 50.99,
+          "sku": "SKU00004",
+          "hsn_code": "",
+          "description": ""
+        }
+      ],
+      "subtotal": 20178.98,
+      "tax_amount": 1816.11,
+      "grand_total": 23811.2,
+      "payment_terms": "Net 30",
+      "notes": "Thank you for your business! Please include invoice number in payment reference."
+    },
+    "extraction_confidence": 1.0,
+    "extraction_model": "llama3.2",
+    "inventory_check": {
+      "available_items": [
+        {
+          "name": "Focus Healt 1869",
+          "quantity": 13.0,
+          "unit": "pcs",
+          "unit_price": 84.92,
+          "sku": "SKU00001",
+          "original_request": "Focus Healt"
+        },
+        {
+          "name": "Often Clothin 1727",
+          "quantity": 49,
+          "unit": "pcs",
+          "unit_price": 265.85,
+          "sku": "SKU00002",
+          "original_request": "Often Clothin"
+        },
+        {
+          "name": "Month Automotiv 6937",
+          "quantity": 30.0,
+          "unit": "pcs",
+          "unit_price": 90.9,
+          "sku": "SKU00003",
+          "original_request": "Month Automotiv"
+        },
+        {
+          "name": "Collection Electronic 4622",
+          "quantity": 13.0,
+          "unit": "pcs",
+          "unit_price": 50.99,
+          "sku": "SKU00004",
+          "original_request": "Collection Electronic"
+        }
+      ],
+      "unavailable_items": []
+    },
+    "invoice_path": "D:\\projects\\email_bot\\data\\invoices\\INV-20260129173426.pdf",
+    "email_sent": true
+  }
+]

@@ -1,0 +1,13 @@
+/* PO Processor - Content Script Styles */
+
+#po-process-btn {
+    font-family: 'Google Sans', Roboto, sans-serif !important;
+}
+
+#po-notification {
+    font-family: 'Segoe UI', -apple-system, sans-serif !important;
+}
+
+#po-notification a:hover {
+    text-decoration: underline !important;
+}
